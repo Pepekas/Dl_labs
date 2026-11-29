@@ -1,6 +1,6 @@
-# Data
-/DL_lab1/test/
+# Datasets
 /DL_lab1/train/
+/DL_lab1/test/
 /DL_lab1/label_map.csv
 
 # Python
@@ -14,9 +14,13 @@ __pycache__/
 .venv/
 venv/
 
-# Environment variables
-.env
+# Model weights
+*.pth
+*.pt
 
 # IDE
 .idea/
 .vscode/
+
+# Environment variables
+.env
