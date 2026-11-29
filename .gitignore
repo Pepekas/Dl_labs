@@ -1,0 +1,22 @@
+# Data
+/DL_lab1/test/
+/DL_lab1/train/
+/DL_lab1/label_map.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# IDE
+.idea/
+.vscode/
