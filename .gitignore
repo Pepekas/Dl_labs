@@ -1,26 +1,32 @@
-# Datasets
-/DL_lab1/train/
-/DL_lab1/test/
-/DL_lab1/label_map.csv
+# Datasets and annotations
+/*_lab*/train/
+/*_lab*/test/
+/*_lab*/valid/
+/CV_lab1/train.csv
+/CV_lab2/test_new/
+/CV_lab3/test_64/
+/CV_lab3/test_64_images.zip
+/Dl_lab1/label_map.csv
+/Dl_lab2/data/
+/Dl_lab3/test_score/
+/Dl_lab3/train.json
 
-# Python
-__pycache__/
-*.pyc
-
-# Jupyter Notebook
-.ipynb_checkpoints/
-
-# Virtual environments
-.venv/
-venv/
-
-# Model weights
+# Training runs, models and predictions
+/CV_lab3/cv3_runs/
+/Dl_lab2/models/
 *.pth
 *.pt
+/*_lab*/submission*.csv
+/CV_lab1/_yandex_submit_cv1.csv
 
-# IDE
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments and local settings
+.venv/
+venv/
 .idea/
 .vscode/
-
-# Environment variables
 .env
